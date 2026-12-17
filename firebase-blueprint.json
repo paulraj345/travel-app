@@ -1,0 +1,29 @@
+{
+  "entities": {
+    "Itinerary": {
+      "path": "users/{userId}/itineraries/{itineraryId}",
+      "schema": {
+        "id": "string",
+        "title": "string",
+        "destination": "string",
+        "startDate": "string",
+        "endDate": "string",
+        "notes": "string",
+        "createdAt": "timestamp"
+      }
+    },
+    "SavedAttraction": {
+      "path": "users/{userId}/saved_attractions/{attractionId}",
+      "schema": {
+        "id": "string",
+        "name": "string",
+        "city": "string",
+        "description": "string",
+        "category": "string",
+        "imageUrl": "string",
+        "rating": "number",
+        "savedAt": "timestamp"
+      }
+    }
+  }
+}

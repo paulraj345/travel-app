@@ -1,0 +1,6 @@
+{
+  "name": "Wanderlust Travel Planner",
+  "description": "Plan custom travel itineraries and discover local attractions with AI and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
